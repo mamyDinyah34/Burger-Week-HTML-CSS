@@ -2,167 +2,163 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-            content="width=device-width, initial-scale=1.0">
-    <link rel="Icon" type="Icon" href="assets/image/group3/Burger Image.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Burger House</title>
+    <link rel="icon" type="image/png" href="assets/image/group3/Burger%20Image.png">
     <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/style.css?1">
+    <link rel="stylesheet" href="assets/css/style.css?3">
 </head>
 <body>
-    <header>
-        <div class="container1">
+    <header class="header">
+        <div class="container">
+            <input type="checkbox" id="menu-checkbox" class="menu-checkbox" aria-label="Menu">
+
             <div class="header-top">
-                <img src="assets/image/group1/logo.png" alt="Logo" class="logo">
-                <div class="header-contat-delivery">Express Delivery +261 32 00 000 00</div>
+                <img src="assets/image/group1/logo.png" alt="Burger House" class="logo">
+                <a class="header-delivery" href="tel:+261320000000">Express Delivery +261 32 00 000 00</a>
+                <label class="menu-toggle" for="menu-checkbox">
+                    <span></span><span></span><span></span>
+                </label>
             </div>
-            <nav class="navigation">
+            <nav class="navigation" id="navigation">
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Menu</a></li>
-                    <li><a href="#">Our storty</a></li>
-                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#story">Our story</a></li>
+                    <li><a href="#contact">Contact us</a></li>
                 </ul>
             </nav>
-            <div class="header-banner">
+            <div class="header-banner" id="home">
                 <div class="header-banner-text">
-                    <span>It is a good time for the great of burgers</span>
+                    <span class="tagline">It is a good time for the great of burgers</span>
                     <h1>Burger <span>week</span></h1>
                 </div>
-                <div class="header-banner-image"> 
+                <div class="header-banner-image">
+                    <img src="assets/image/group1/img_promo_banner.png" alt="Promo burger" width="619" height="534">
                     <div class="price-promo">
                         <span class="price">$5<small>.49</small></span>
                         <span class="desc-promo">only</span>
                     </div>
-                    <img src="assets/image/group1/img_promo_banner.png" alt="Promo" width="619" height="534"><br>
                 </div>
             </div>
         </div>
     </header>
-    <main class="group2">
+
+    <main>
+        <section class="group2 container" id="menu">
             <div class="try-it-today">
-                <div class="texte1">try it today <span>most popular burger</span></div>
-                <div class="texte2">try it today <span>more fun</span><span class="span1">more taste</span></div>
-                <div class="texte3">try it today <span>Fresh & Chili</span></div>
+                <article class="promo promo1">try it today <span>most popular burger</span></article>
+                <article class="promo promo2">try it today <span>more fun</span><span>more taste</span></article>
+                <article class="promo promo3">try it today <span>Fresh &amp; Chili</span></article>
             </div>
-                <div class="transition">
-                <div class="text1">Always Tasty Burger</div>
-                <div class="text2">Choose & Enjoy</div>
-                <div class="text3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                     et dolore magna aliqua.Quis <br>ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan vel facilisis</div>
+
+            <div class="transition">
+                <p class="badge">Always Tasty Burger</p>
+                <h2 class="section-title">Choose &amp; Enjoy</h2>
+                <p class="intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus
+                    commodo viverra maecenas accumsan vel facilisis.</p>
             </div>
+        </section>
+        <section class="group3 container">
+            <div class="products">
+                <article class="product">
+                    <div class="product-image">
+                        <img src="assets/image/group3/lorem1.png" alt="Burger 1" width="536" height="320">
+                    </div>
+                    <h3>Lorem ipsum dolor</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                    <a class="btn-order" href="#reservation">order now</a>
+                </article>
+                <article class="product">
+                    <div class="product-image">
+                        <img src="assets/image/group3/lorem2.png" alt="Burger 2" width="441" height="355">
+                    </div>
+                    <h3>Lorem ipsum dolor</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                    <a class="btn-order" href="#reservation">order now</a>
+                </article>
+                <article class="product">
+                    <div class="product-image">
+                        <img src="assets/image/group3/lorem3.png" alt="Burger 3" width="553" height="329">
+                    </div>
+                    <h3>Lorem ipsum dolor</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                    <a class="btn-order" href="#reservation">order now</a>
+                </article>
+            </div>
+        </section>
+        <section class="group4 container" id="story">
+            <div class="discover">
+                <div class="discover-text">
+                    <p class="discover-kicker">discover</p>
+                    <h2>upcoming events</h2>
+                    <p class="discover-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                        eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices
+                        gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                    <img class="discover-dots" src="assets/image/g4/Ellipse.png" alt="">
+                </div>
+                <div class="discover-image">
+                    <img src="assets/image/g4/BurgerImageb.png" alt="Burger" width="659" height="440">
+                </div>
+            </div>
+        </section>
+        <section class="reservation container" id="reservation">
+            <img class="reservation-burger" src="assets/image/g4/Bur.png" alt="">
+            <h2 class="reservation-title">Reservation <span>Book your table</span></h2>
+            <img class="reservation-bottle" src="assets/image/g4/Bottle.png" alt="">
+            <form class="reservation-form" action="apropos">
+                <label class="field">Name
+                    <input type="text" name="name" autocomplete="name" required>
+                </label>
+                <label class="field">Email
+                    <input type="email" name="email" autocomplete="email" required>
+                </label>
+                <label class="field">Date
+                    <input type="date" name="date" required>
+                </label>
+                <label class="field">Time
+                    <input type="time" name="time" required>
+                </label>
+                <label class="field">People
+                    <input type="number" name="people" min="1" max="20" required>
+                </label>
+                <button type="submit">Find a table</button>
+            </form>
+
+            <img class="reservation-food" src="assets/image/g4/Image.png" alt="">
+        </section>
     </main>
-    <main class="group3">
-        <div class="container3">
-            <div class="lorem_burger">
-                <div class="lorem">
-                    <img src="assets/image/group3/lorem1.png" alt="lorem1" width="536px" height="320px">
-                    <div class="txt">
-                        <div class="lorem_texte">Lorem ipsum dolor</div>
-                        <div class="lorem_textebas">lorem ipsum dolor sit amet, consectetur<br> adipiscing elit, sed do</div>
-                        <div class="lorem_oder">oder now</div>
-                    </div>
-                </div>
-                <div class="lorem">
-                    <img src="assets/image/group3/lorem2.png" alt="lorem2"  width="441px" height="355px">
-                    <div class="txt">
-                        <div class="lorem_texte">Lorem ipsum dolor</div>
-                        <div class="lorem_textebas">lorem ipsum dolor sit amet, consectetur<br> adipiscing elit, sed do</div>
-                        <div class="lorem_oder">oder now</div>
-                    </div>
-                </div>
-                <div class="lorem">
-                    <img src="assets/image/group3/lorem3.png" alt="lorem3" width="553px" height="329px">
-                    <div class="txt">
-                        <div class="lorem_texte">Lorem ipsum dolor</div>
-                        <div class="lorem_textebas">lorem ipsum dolor sit amet, consectetur<br> adipiscing elit, sed do</div>
-                        <div class="lorem_oder">oder now</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main> 
-    <main class="group4">
-         <div class="discover">
-            <div class="discover_texte">
-                <div class="discover_texte1">
-                    discover
-                </div>
-                <div class="discover_texte2">upcoming events</div>
-                <div class="discover_texte3">
-                    <p>lorem ipsum dolor sir amet, consectetur adipiscing elit,<br> sed do eiusmod tempor incididunt ut laboer et dolore magna aliqua.
-                        <br> Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecemnas accumsan lacus vel facilisis</p>
-                    <img src="assets/image/g4/Ellipse.png" alt="ellipse">
-                </div>
-            </div>
-            <div class="discover_image">
-                <img src="assets/image/g4/BurgerImageb.png" alt="image" width="659px" height="440px">
-            </div>
-        </div>
-    </main>
-    <div class="group4_1">
-        <div class="reservation">
-            <div class="premier">
-                <div class="burimage">
-                    <img id="burger" src="assets/image/g4/Bur.png" alt="Burger">
-                    <div class="partie1_texte1">
-                        RESERVATION
-                        <br> <span>BOOK YOUR TABLE</span>
-                    </div>
-                </div>
-            </div>
-            <div class="partie2">
-                <div class="bottle">
-                    <img id="bottle1" src="assets/image/g4/Bottle.png" alt="Bottle">
-                </div>
-                <div class="form">
-                    <form action="apropos">
-                        <input type="text" id="name" name="name" placeholder="NAME">
-                        <input type="email" name="email" id="email" placeholder="EMAIL">
-                        <input type="date" id="date" name="date" placeholder="DATE">
-                        <input type="time" name="time" id="time" placeholder="TIME">
-                        <input type="number" name="people" id="people" placeholder="PEOPLE">
-                        <input type="submit" value="FIND A TABLE">
-                    </form>
-                </div>
-                <div class="food">
-                    <img id="food1" src="assets/image/g4/Image.png" alt="food">
-                </div>
-            </div>
-        </div>      
-    </div>
-    <main class="group6">
+    <footer class="group6 container" id="contact">
         <div class="final">
-            <div class="burgerlogo"> 
-                <img src="assets/image/g6/Place Your Logo Here (Double Click to Edit).png" alt="burger">
-            </div>
-            <div class="content">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do <br>
-                    eiusmod tempor incididunt ut laboreet dolore magna aliqua.<br>
-                    Quis ipsum suspendisse ultrices gravida. Risus commodo viver <br>
-                    ra maecemnas accumsan lacus vel facilisis</p>           
-                <div class="adresse">
-                    <div class="location">
-                        <img src="assets/image/g6/Location Icon.png" alt="Location">
-                       <span>Main Road, Building Name, Country</span>
+            <img class="footer-logo" src="assets/image/g6/Place Your Logo Here (Double Click to Edit).png" alt="Burger House">
+
+            <div class="footer-content">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                    labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra
+                    maecenas accumsan lacus vel facilisis.</p>
+
+                <address class="address">
+                    <div class="address-line">
+                        <img src="assets/image/g6/Location Icon.png" alt="Address">
+                        <span>Main Road, Building Name, Country</span>
                     </div>
-                    <div class="email">
+                    <div class="address-line">
                         <img src="assets/image/g6/Email.png" alt="Email">
-                        <span>info@companyname.com</span>
+                        <a href="mailto:info@companyname.com">info@companyname.com</a>
                     </div>
-                </div>
-            </div> 
-            <div class="Icon">
+                </address>
+            </div>
+            <div class="footer-bottom">
                 <span>© Company Name 2020. All rights reserved.</span>
                 <div class="social-icons">
-                    <img src="assets/image/g6/Insta.png" alt="Insta">
-                    <img src="assets/image/g6/Facebook.png" alt="Facebook">
-                    <img src="assets/image/g6/Twitter.png" alt="Twitter">
-                    <img src="assets/image/g6/WhatsApp.png" alt="WhatsApp">
+                    <a href="#" aria-label="Instagram"><img src="assets/image/g6/Insta.png" alt=""></a>
+                    <a href="#" aria-label="Facebook"><img src="assets/image/g6/Facebook.png" alt=""></a>
+                    <a href="#" aria-label="Twitter"><img src="assets/image/g6/Twitter.png" alt=""></a>
+                    <a href="#" aria-label="WhatsApp"><img src="assets/image/g6/WhatsApp.png" alt=""></a>
                 </div>
             </div>
         </div>
-    </main>
-</div>
+    </footer>
 </body>
 </html>
